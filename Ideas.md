@@ -61,3 +61,22 @@ Step 5: Payer app screen gets updated with the amount to pay and whether to conf
 Step 6: Payer and Payee app screens waits for the response to see whether the transaction was successful
 
 Step 7: Show successful payment message
+
+###### Alternative Flow For Mobile Transaction
+
+Step 1: Payee go to "Accept Payments" view and enter the amount to be charged from Payer.
+
+Step 2: Payer click "Pay By HC" button to activate NFC transcation
+
+Step 3: Both phones tap to communicate via NFC
+
+Step 4: Payee app sends payee identifier (or device id) and the amount to be charged to Payer App
+
+Step 5: Payer sees the amount to pay and agrees to pay the given amount by clicking "Pay Now" button.
+
+Step 6: Payer app will call backend REST API by passing both payee identifier and amount. Server will do the transaction between two parties and send the status (Success or failure message and remaining balance) to Payer in the response call.
+
+Step 7: Payee refresh the view and see he is paid by the Payer. (or if possible update Payee via a push notification)
+
+Note: In this scenario Payee doesn't send any request regarding the transaction to the server. Only payer sends the request.
+
