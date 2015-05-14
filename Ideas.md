@@ -30,3 +30,9 @@ Sleep, Activity, Food, and Mind
 7. Introduce personalize goals for users. For example if a users has completed 100k steps during this week, the app should propose the user to take 1000 more steps for next week. Rewards HealthCoins when user achieve the goal.
 
 8. Introduce Status Levels like bronze, silver, gold and platinum for Individual users similar in [Travel Smart Rewards](https://travelsmartrewards.sg/). We can set goals to user to go higher in status level. (Check the example from TravelSmartRewards : _You need 3 decongesting trips this week to reach silver status_) 
+
+9. Another idea can be borrowed from TravelSmart : "Each week, some lucky users will be given special Magic Box offers to allow them to earn extra points."
+
+10. Display the history and the rate of coins accumulations using graphical way. We can use d3.js/highcharts to draw graphs and tables...etc.
+
+
