@@ -10,9 +10,23 @@ Users can redeem these HealthCoins in number of ways. Consider following scenari
 
 4. Insurance companies can use HealthCoins to give discounts for the premiums.
 
-5. Food logging. There are already a ton of apps in the market but in this case the user acquires HealthCoins for logging, so they can keep logging and make it a rewarding activity. We can tie up with food vendors where the user can just send us a picture of the invoice and we can parse the items they have ordered.
-
-6. Health education. We can ask them questions about health, and for correct answers we give them HealthCoins.
 
 ### The 4 pillars
 Sleep, Activity, Food, and Mind
+
+### User Stories
+1. User registration (Individual and Partners)
+
+2. Synchronizing data on Steps, exercises and Sleep from Fitness APIs for Individuals
+
+3. Food logging. There are already a ton of apps in the market but in this case the user acquires HealthCoins for logging, so they can keep logging and make it a rewarding activity. We can tie up with food vendors where the user can just send us a picture of the invoice and we can parse the items they have ordered.
+
+4. Individual users are able to authorize partners to read & deduct HealthCoins
+
+5. Health education. We can ask them questions about health, and for correct answers we give them HealthCoins.
+
+6. Design a intelligent platform to rewarding HealthCoins based on user activities such as how frequent they do exercises, how often they log food, how much they are having sleep
+
+7. Introduce personalize goals for users. For example if a users has completed 100k steps during this week, the app should propose the user to take 1000 more steps for next week. Rewards HealthCoins when user achieve the goal.
+
+8. Introduce Status Levels like bronze, silver, gold and platinum for Individual users similar in [Travel Smart Rewards](https://travelsmartrewards.sg/). We can set goals to user to go higher in status level. 
