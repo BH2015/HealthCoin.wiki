@@ -35,4 +35,5 @@ Sleep, Activity, Food, and Mind
 
 10. Display the history and the rate of coins accumulations using graphical way. We can use d3.js/highcharts to draw graphs and tables...etc.
 
+11. We can encourage users to do frequent health checkups by rewarding coins per health checkup. We can partner with hospitals and medical centers to collect these information.. (We might not be able to implement this feature, but we can project this idea as a prospective feature during the demo)
 
