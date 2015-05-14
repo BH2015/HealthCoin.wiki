@@ -37,15 +37,11 @@ Sleep, Activity, Food, and Mind
 11. We can encourage users to do frequent health checkups by rewarding coins per health checkup. We can partner with hospitals and medical centers to collect these information.. (We might not be able to implement this feature, but we can project this idea as a prospective feature during the demo)
 
 ##### Mobile Payments
-12. Allow an end-user to pay with HealthCoins thru their NFC-enabled smart devices. Tapping the end-user and vendor phones to make a transaction
-13. We can achieve story 11 above using NFC enabled devices to transfer the data about health checkups to collect HealthCoins.
-14. When individual users buy health/fitness equipment from partnered retail shops, they can use NFC devices to  collect HealthCoins  
+12.Create a two different mobile apps (Android) one for Individual User and one for Partner.
 
-###### Transaction flow
-Step 1: Both payer and payee open their respective apps (end-user app and vendor app)
-Step 2: Both phones tap to communicate via NFC
-Step 3: Payer app screen will indicate to user that payment has been initiated and waiting for update from server for the amount to deduct
-Step 4: Payee app screen will ask the user to enter the amount to charge to the user and submit to the server
-Step 5: Payer app screen gets updated with the amount to pay and whether to confirm the transaction
-Step 6: Payer and Payee app screens waits for the response to see whether the transaction was successful
-Step 7: Show successful payment message
+13. Allow an end-user to pay with HealthCoins thru their NFC-enabled smart devices. Tapping the end-user and vendor phones to make a transaction
+
+14. We can achieve story 11 above using NFC enabled devices to transfer the data about health checkups to collect HealthCoins.
+
+15. When individual users buy health/fitness equipment from partnered retail shops, they can use NFC devices to  collect HealthCoins  
+
