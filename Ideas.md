@@ -17,7 +17,7 @@ Sleep, Activity, Food, and Mind
 ### User Stories
 1. User registration (Individual and Partners)
 
-2. Synchronizing data on Steps, exercises and Sleep from Fitness APIs for Individuals
+2. Synchronizing data on Steps, Exercises/Calories burned and Sleep from Fitness APIs for Individuals
 
 3. Food logging. There are already a ton of apps in the market but in this case the user acquires HealthCoins for logging, so they can keep logging and make it a rewarding activity. We can tie up with food vendors where the user can just send us a picture of the invoice and we can parse the items they have ordered.
 
