@@ -45,3 +45,17 @@ Sleep, Activity, Food, and Mind
 
 15. When individual users buy health/fitness equipment from partnered retail shops, they can use NFC devices to  collect HealthCoins  
 
+###### Mobile Transaction Flow
+Step 1: Both payer and payee open their respective apps (end-user app and vendor app)
+
+Step 2: Both phones tap to communicate via NFC
+
+Step 3: Payer app screen will indicate to user that payment has been initiated and waiting for update from server for the amount to deduct
+
+Step 4: Payee app screen will ask the user to enter the amount to charge to the user and submit to the server
+
+Step 5: Payer app screen gets updated with the amount to pay and whether to confirm the transaction
+
+Step 6: Payer and Payee app screens waits for the response to see whether the transaction was successful
+
+Step 7: Show successful payment message
